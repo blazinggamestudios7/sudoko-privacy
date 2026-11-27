@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sudoku privacy policy</title>
+<!-- Shown in the app (Settings → Data → Privacy policy) and meant to be hosted as-is
+     for the Google Play listing. -->
+<style>
+  :root { --bg: #f3f4f8; --card: #ffffff; --text: #161a26; --text-2: #4a5164; --accent: #4f5bff; --border: #e3e6ef; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #0e1016; --card: #161922; --text: #e8eaf2; --text-2: #b3b8c8; --accent: #7b84ff; --border: #272c3b; }
+  }
+  :root[data-theme="dark"] { --bg: #0e1016; --card: #161922; --text: #e8eaf2; --text-2: #b3b8c8; --accent: #7b84ff; --border: #272c3b; }
+  :root { color-scheme: light; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; } }
+  :root[data-theme="dark"] { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15.5px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 24px 22px; }
+  h1 { margin: 0 0 4px; font-size: 26px; line-height: 1.25; }
+  .date { margin: 0 0 18px; color: var(--text-2); font-size: 13.5px; }
+  .summary { margin: 0 0 8px; padding: 14px 16px; border-radius: 12px; background: color-mix(in srgb, var(--accent) 10%, var(--card));
+             border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); }
+  h2 { margin: 26px 0 6px; font-size: 18px; }
+  p, li { color: var(--text-2); }
+  ul { padding-left: 20px; margin: 6px 0; }
+  li { margin: 4px 0; }
+  b { color: var(--text); }
+  a { color: var(--accent); }
+  @media (max-width: 480px) { main { padding: 16px 12px 32px; } .card { padding: 18px 16px; } h1 { font-size: 22px; } }
+  /* Inside the app's Privacy policy window: no second frame inside the window's own */
+  .embedded body { background: transparent; font-size: 14.5px; }
+  .embedded main { padding: 4px 6px 16px; }
+  .embedded .card { border: 0; padding: 4px 6px; background: transparent; }
+  .embedded h1 { display: none; }
+</style>
+<script>
+  // Inside the app, follow its light / dark theme (the app passes ?theme=dark or ?theme=light).
+  (function () {
+    var m = /[?&]theme=(dark|light)/.exec(location.search);
+    if (m) document.documentElement.setAttribute("data-theme", m[1]);
+    if (m) document.documentElement.classList.add("embedded");
+  })();
+</script>
+</head>
+<body>
+<main>
+<div class="card">
+  <h1>Privacy policy</h1>
+  <p class="date">Sudoku by Blazing Game Studios · Effective 27 November 2026</p>
+
+  <p class="summary"><b>In short:</b> Sudoku itself doesn't collect, send or sell any personal data, has no
+    analytics, and never sends your games or progress anywhere: everything you do in the game stays on your device.
+    On Android the app can show <b>rewarded video ads from Google AdMob</b>, only when you choose to watch one for a
+    boost; Google collects some data to show them (see <a href="#ads">Ads</a>). The app also uses the internet for the
+    optional Google Play Games sign-in and to check Google Play for updates.</p>
+
+  <h2>What the app stores, and where</h2>
+  <p>To work, the game keeps these on your own device (phone or computer) only:</p>
+  <ul>
+    <li>your games in progress, finished games and statistics (times, scores, stars, streaks, techniques used);</li>
+    <li>your settings, profile name and the items you've unlocked or bought with in-game stars and diamonds;</li>
+    <li>daily puzzle results, achievements, quests and post-game reviews;</li>
+    <li>automatic backups of the above, made on the device once a day.</li>
+  </ul>
+  <p>None of this is sent to the developer or to anyone else. Uninstalling the app (or deleting its data folder
+    on a computer) removes it.</p>
+
+  <h2>Problem reports</h2>
+  <p>If something goes wrong (an error in the game or a crash), the app saves a short technical note on your
+    device: the app version, your device model and system version, and the error message with where in the code
+    it happened. It contains no personal information and is <b>never sent automatically</b>. You can look at it in
+    <b>Settings → Data → Problem reports</b>, delete it, or choose to share it yourself (for example by email)
+    if you'd like the developer to look into a problem.</p>
+
+  <h2>Permissions (Android)</h2>
+  <ul>
+    <li><b>Vibration</b>, for light feedback when you place numbers (you can turn it off in Settings).</li>
+    <li><b>Notifications</b>, only if you switch on the daily reminder. Android asks you first, and you can turn it off at any time.</li>
+    <li><b>Run at startup</b>, so a daily reminder you've switched on still arrives after the phone restarts.</li>
+    <li><b>Internet</b>, used by Google Play Games to sign you in, by Google Play to check for updates, and by
+      Google AdMob to show the ads you choose to watch (see below). The game itself sends nothing.</li>
+    <li><b>Advertising ID</b>, added by Google's ads software so AdMob can show and measure ads. You can reset or
+      delete it in your phone's settings (Google → Ads).</li>
+  </ul>
+  <p>The app doesn't ask for your location, contacts, camera, microphone or files.</p>
+
+  <h2 id="ads">Ads (Android)</h2>
+  <p>The Play screen offers <b>boosts</b> (1.5× diamonds, 1.5× experience, or both, for 30 minutes) that you can get
+    by watching a short video ad. Ads appear <b>only</b> when you tap a boost and confirm; there are no banner or
+    pop-up ads, and the game never shows ads on its own. The ads are provided by <b>Google AdMob</b>.</p>
+  <p>To show ads, measure them and prevent fraud, Google's ads software on your phone may collect your device's
+    advertising ID, IP address, general device and app information (such as model, system version and language) and
+    how you interact with the ads, and may use them to personalise ads where you've allowed it. This is handled by
+    Google under its own policies: <a href="https://policies.google.com/technologies/partner-sites">How Google uses
+    information from sites or apps that use its services</a>. The developer doesn't receive any of it, only
+    anonymous totals of how many ads were shown.</p>
+  <p>In the European Economic Area, the UK and Switzerland the app first asks for your consent with Google's consent
+    form. You can change your choice at any time in <b>Settings → Data → Ad privacy choices</b>. Elsewhere you can
+    limit personalised ads in your phone's settings (Google → Ads).</p>
+
+  <h2>Services from Google and your device</h2>
+  <ul>
+    <li><b>Google Play Games:</b> if you have a Play Games profile, Google may sign you in to it when the app starts,
+      or when you tap <b>Sign in</b> in your profile. The sign-in is handled by Google under its own privacy policy.
+      The app only receives your Play Games display name, to show it in your profile on the device; it isn't sent
+      anywhere else.</li>
+    <li><b>Android backup:</b> if backup is turned on for your Google account, Android may include the game's data in
+      your device backup so it comes back on a new phone. That backup is handled by Google under its own privacy
+      policy; the developer can't see it.</li>
+    <li><b>Google Play:</b> Google Play may share anonymous crash and performance statistics (Android vitals) with the
+      developer if you've allowed usage and diagnostics in your phone's settings. These don't identify you.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Sudoku is a general-audience puzzle game and isn't directed at children under 13. The game itself collects no
+    personal data from anyone; the optional ads are served by Google under its policies.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If the app ever starts handling data differently, this page will be updated first and the date above changed.</p>
+
+  <h2>Contact</h2>
+  <p>Sudoku is made by <b>Blazing Game Studios</b>. Questions about this policy or the app:
+    <a href="mailto:blazinggamestudios7@gmail.com">blazinggamestudios7@gmail.com</a></p>
+</div>
+</main>
+</body>
+</html>
